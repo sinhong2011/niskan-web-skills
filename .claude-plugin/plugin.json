@@ -1,0 +1,11 @@
+{
+  "name": "niskan-web-skills",
+  "version": "1.0.0",
+  "description": "AI agent skills for scaffolding new projects from niskan516 templates",
+  "author": {
+    "name": "niskan516"
+  },
+  "repository": "https://github.com/niskan516/niskan-web-skills",
+  "license": "MIT",
+  "keywords": ["template", "scaffolding", "nextjs", "tanstack", "elysiajs", "tauri", "expo"]
+}
